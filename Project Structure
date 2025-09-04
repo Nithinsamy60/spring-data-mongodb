@@ -1,0 +1,10 @@
+spring-mongo-employee/
+│── pom.xml
+│── src/main/java/com/example/employee/
+│   ├── SpringMongoEmployeeApplication.java
+│   ├── model/Employee.java
+│   ├── repository/EmployeeRepository.java
+│   └── controller/EmployeeController.java
+│── src/main/resources/
+│   ├── application.properties
+│   └── templates/index.html
